@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+/* ─── Sienna Design System ─── */
+:root {
+  --bg: #fdfbf7;
+  --bg-alt: #f6f2ea;
+  --bg-card: #faf8f3;
+  --terracotta: #c36b4f;
+  --terracotta-dark: #a8573d;
+  --terracotta-light: #e8b9a8;
+  --sage: #7a8b7b;
+  --sage-light: #e2e8e2;
+  --sage-dark: #5d6c5e;
+  --border: #e5e0d8;
+  --border-strong: #c9c2b8;
+  --text-primary: #2d241c;
+  --text-heading: #1c1615;
+  --text-muted: #8a7e73;
+  --text-inverse: #fdfbf7;
+  --success: #6b8c6b;
+  --warning: #d4a045;
+  --danger: #c34f4f;
+  --gauge-fill: #c36b4f;
+  --gauge-track: #e5e0d8;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1c1615;
+    --bg-alt: #26201e;
+    --bg-card: #2a2421;
+    --terracotta: #c36b4f;
+    --terracotta-dark: #da8a6e;
+    --terracotta-light: #7a4535;
+    --sage: #8fa08f;
+    --sage-light: #3d463d;
+    --sage-dark: #8fa08f;
+    --border: #3d322c;
+    --border-strong: #5a4b42;
+    --text-primary: #e5e0d8;
+    --text-heading: #fdfbf7;
+    --text-muted: #a89a8e;
+    --text-inverse: #1c1615;
+    --success: #7fa07f;
+    --warning: #c9a04a;
+    --danger: #c34f4f;
+    --gauge-fill: #c36b4f;
+    --gauge-track: #3d322c;
+  }
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-bg-alt: var(--bg-alt);
+  --color-bg-card: var(--bg-card);
+  --color-terracotta: var(--terracotta);
+  --color-terracotta-dark: var(--terracotta-dark);
+  --color-terracotta-light: var(--terracotta-light);
+  --color-sage: var(--sage);
+  --color-sage-light: var(--sage-light);
+  --color-sage-dark: var(--sage-dark);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-text-primary: var(--text-primary);
+  --color-text-heading: var(--text-heading);
+  --color-text-muted: var(--text-muted);
+  --color-text-inverse: var(--text-inverse);
+  --color-success: var(--success);
+  --color-gauge-fill: var(--gauge-fill);
+  --color-gauge-track: var(--gauge-track);
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+  --animate-fade-in: fade-in 0.5s ease-out;
+}
+
+/* ─── Page Mount Fade-In ─── */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ─── Base Styles ─── */
+body {
+  background: var(--bg);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+}
+
+/* ─── Scrollbar ─── */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 3px;
+}
+
+/* ─── Section padding utility ─── */
+.section-padding {
+  padding-left: clamp(1.5rem, 5vw, 4rem);
+  padding-right: clamp(1.5rem, 5vw, 4rem);
+}
